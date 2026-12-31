@@ -7,6 +7,10 @@ After a release, move the entries from `Unreleased` into a versioned section and
 
 ## Unreleased
 
+### Changed
+
+- Reduced the size of the release package by leaving out the documentation screenshots; the README loads them from GitHub.
+
 ## 2.2.6.7 - 2026-07-06
 
 ### Added
